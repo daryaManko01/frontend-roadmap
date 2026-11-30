@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Book Catalog</title>
+
+        <link rel="stylesheet" href="../style.css">
+    </head>
+
+    <body>
+        <header class="header">
+            <figure class="header__logo" >
+                <img
+                        src="../assets/book.svg"
+                        alt="Logo"
+                >
+            </figure>
+            <div>
+                <p class="header__title">The Library</p>
+                <p class="header__description">Discover your next favorite book</p>
+            </div>
+        </header>
+
+        <main class="page">
+            <section class="page__hero hero">
+                <h1 class="hero__title">Discover Your Next Great Read</h1>
+                <p class="hero__description">Search millions of books, build your personal library, and never lose track
+                    of what to read next.</p>
+                <form class="search-form">
+                    <div class="search-form__field">
+                        <figure class="search-form__icon">
+                            <img src="../assets/search.svg"
+                                 alt="Search for books by title or author">
+                        </figure>
+
+                        <input
+                                class="search-form__input"
+                                id="search"
+                                type="text"
+                                placeholder="Search for books by title or author..."
+                        >
+
+                    </div>
+                    <button
+                            class="btn btn--primary"
+                            type="submit"
+                            id="searchButton"
+                    >Search
+                    </button>
+                </form>
+            </section>
+
+            <section class="page__catalog catalog">
+                <div class="catalog__grid"></div>
+            </section>
+
+            <aside class="page__favorites favorites">
+                <section class="favorites__header">
+                    <button class="btn btn--icon"
+                            type="button"
+                    >
+                        <img
+                                src="../assets/heart.svg"
+                                alt="Add a book to the Favorites section"
+                        >
+                    </button>
+                    <h2 class="favorites__title">Favorites</h2>
+                </section>
+
+                <section class="favorites__list"></section>
+            </aside>
+
+        </main>
+        <footer class="page__footer footer">
+            <p>© 2026 The Library. Powered by Open Library.</p>
+        </footer>
+
+        <script type="module" src="../js/main.js"></script>
+    </body>
+</html>
+
+
+
+

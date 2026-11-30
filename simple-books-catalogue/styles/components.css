@@ -33,7 +33,7 @@
     background-color: var(--favorite);
 }
 
-.btn--icon img {
+.btn--icon img {%
     width: 15px;
     height: 15px;
 }
