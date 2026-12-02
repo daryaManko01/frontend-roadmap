@@ -1,8 +1,6 @@
-@import url('./styles/variables.css');
-@import url('./styles/base.css');
-@import url('./styles/components.css');
-
-/* GENERAL LAYOUT */
+@import "variables.css";
+@import "base.css";
+@import "components.css";
 
 body {
     background-color: var(--background);

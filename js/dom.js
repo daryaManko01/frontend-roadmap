@@ -33,10 +33,10 @@ export function renderBooks(books, onFavoriteClick) {
         const heartImg = document.createElement("img");
 
         if (!book.isFavorite) {
-            heartImg.src = "../assets/heart.svg";
+            heartImg.src = "/assets/heart.svg";
             heartImg.alt = "Add a book to favorites";
         } else {
-            heartImg.src = "../assets/favoritesHeart.png";
+            heartImg.src = "/assets/favoritesHeart.png";
             heartImg.alt = "Remove a book from favorites";
         }
 
@@ -102,7 +102,7 @@ export function renderFavoritesTask(favorites, onFavoriteClick) {
         );
 
         const heartImg = document.createElement("img");
-        heartImg.src = "../assets/favoritesHeart.png";
+        heartImg.src = "/assets/favoritesHeart.png";
         heartImg.alt = "Remove a book from favorites";
 
         addFavoritesBooks.append(heartImg);
